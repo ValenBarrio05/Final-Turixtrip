@@ -1,0 +1,536 @@
+body {
+    background-color: #dcf6f6;
+    color: #000082;
+    font-family:'Poppins', Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header .contenedor { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+header .logoturixtrip {
+    height: 40px;
+}
+/*header .contenedor {
+    width: 100%;
+    /* display: flex; /*Se activa FlexBox
+    justify-content: space-between;
+    align-items: center; solución con gemini */
+    /*padding: 10px;/*
+} 
+
+header .logoturixtrip {
+    /* align-self: flex-start;
+    padding: 30px 0px; 
+    height: 40px;
+    margin: 10px 30px;
+} */
+
+header .menu {
+    background-color: #1D71B8;
+    /* width: 60%;
+    text-align: right; */
+    /* display: flex;
+    justify-content: flex-end; /*solución con gemini, no me gusto
+    text-align: end; */
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+header .menu a {
+    font-size: 15px;
+    /* display: inline-block; */
+    padding: 5px 15px;
+    text-decoration: none;
+    color: white;
+}
+
+header .menu a:hover {
+    background-color: #50a2e6;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 10px rgba(0,0,0,.5);
+}
+
+section h2 { /*separo todos los h2 del margen de la página*/
+    padding: 20px 50px;
+}
+
+/********/
+
+.seccion-inicio {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    gap: 30px; /*chat gpt*/
+    max-width: 1200px;
+    margin: 0 auto; /* centra el contenido esto se rompia antes porque tenia 50px en lugar de auto */
+    padding: 0 15px;
+}
+
+.paquetes {
+   display: flex;
+   flex: 0 0 70%; /* ocupa el 70% del ancho */
+   max-width: 70%;
+   flex-direction: row;
+   flex-wrap: wrap;
+   justify-content: center;
+   box-sizing: border-box;
+}
+
+section.paquetes article.paquetes { /*Chat gpt*/
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+    gap: 25px; /*propiedad que define el espacio entre elementos hijos*/
+    width: 100%;
+}
+
+section.paquetes article.paquetes div {
+    width: 260px;
+    text-align: center;
+}
+
+.paquetesimg{
+    border-radius: 10px;
+    height: auto;
+    width: 100%;
+}
+
+.paquetesimg:hover { /*de esta forma le damos estilos cuendo le pasamos por encima con el mouse*/
+    opacity: 0.5;
+    width: 101%;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 10px rgba(0,0,0,.5);
+}
+
+.paquete-contenido { 
+    display: flex;
+    flex-direction: column; /* Apila la imagen y el h4 verticalmente */
+    text-decoration: none; /* elimina el subrayado del enlace */
+    color: inherit; /* Hereda el color del texto */
+    /* Este contenedor debe ser relativo para asegurar que el h4 se superponga
+       correctamente y tenga un contexto de apilamiento (z-index) (segun ia)*/
+    position: relative; 
+    /*decidi no agregar z index porque duncionaba bien sin la necesidad de este*/
+}
+section .paquetes h4 {
+    background-color: rgba(255, 255, 255, 0.6);
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 10px;
+    align-self: center;
+    margin-top: -40px; /* para darle una separacion especifica a los lementos*/
+    position: relative;
+
+}
+
+.paquetes:hover{
+    width: 105%;
+    height: 105%;
+    transition: all 0.4s ease;
+}
+                                /***************
+                                    OFERTAS
+                                ***************/
+.ofertas {
+    flex: 0 0 30%; /* ocupa el 30%  del contenedor*/
+    background-color: #E4D5B7;
+    padding: 30px 15px; /*pongo margen interno para que se vea como un marco entre el fondo de ofertas y el del ul*/
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+.ofertas h3 {
+    text-align: center; 
+    margin-bottom: 20px;
+}
+
+aside ul {
+    border-radius: 10px;
+    background-color: #e2c792;
+}
+.ofertasli {
+    align-items: center;
+    list-style-type: none; /*tipo de viñeta del li, no quiero que la tenga*/
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.ofertasli img {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 8px;
+    display: block ;
+    margin-bottom: 0;
+}
+
+
+                /************
+                   FERIADOS
+                ************/
+.feriados {
+    background-color: #1D71B8;
+    color: white;
+    /* text-align: left; lo puse pero no veo cambios */
+}
+
+.feriados article {
+    display: flex;
+    width: 100%; 
+    flex-direction: column;
+    /*ayuda de gemini porque se me rompia el p y aparecia arriba del p y l aimagen centrada como queria*/
+}
+
+a {
+    text-decoration: none;
+}
+
+a:visited{
+    color: #000082;
+  
+}
+
+.aferiado:hover{
+color: #7cb3d7;
+text-shadow: 0 5px 5px rgba(0,0,0,.5);;
+}
+
+.linkferiados {
+    width: 100%;
+    padding: px;
+    
+}
+ 
+
+.calendario {
+   width: 100%; 
+   margin: 20px auto;
+   padding: 20px;
+}
+
+.calendario img {
+    margin-bottom: 45px;
+    vertical-align: top;
+    width: 100%;
+}
+
+p {
+    margin-left: 50px; /*todos los p se posicionan a 50 px a la izq*/
+}
+
+section .destinos { /*Los destinos se comportan como filas e iran a la fila de abajo cuando no quepan, todos centrados horizontalmente*/
+   display: flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+   justify-content: center;
+}
+
+.argentina,
+.brasil,
+.chile,
+.uruguay,
+.paraguay {
+    width: 200px;
+    height: 112px;
+    margin-left: 60px;
+    margin-bottom: 30px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* lleva el h4 al pie  del contenedor*/
+    align-items: center;
+
+}
+
+
+.destinos-contenido {
+    height: 100%;
+    width: 100%;
+    /* padding: 10px 60px; */
+    border-radius: 20px;
+    
+}
+.destinos-h4 {
+    padding: 6px;
+    background-color: rgba(220, 246, 246, 0.5);
+    border-radius: 10px;
+    padding: 5px 10px;
+    align-self: center;
+    margin-top: -40px; /*separacion entre la img y el texto*/
+    position: relative;
+}
+
+
+.sobrenosotros{
+    background-color: #1D71B8;
+    color: white;
+    text-align: left;
+    padding: 20px 0px;
+}
+
+.h2sb {
+    text-align: center; /*Pongo el titulo al centro*/
+}
+
+.tipsdeviaje { 
+    padding-bottom: 30px; /*para separar el p del contenedor de abajo*/
+}
+
+.equipaje {
+    background-color: #1D71B8;
+    color: white;
+    /* text-align: left; antes habia texto, ahora es una foto */
+    padding: 20px 0px;
+}
+
+.divequipaje {
+    margin: 40px;
+    padding: 20px 50px;
+    background-color:  rgba(220, 246, 246, 0.5);
+    border-radius: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+}
+
+.paquete-equipaje {
+    display: flex; /* hace que las dos img estén una al lado de la otra */
+    flex-direction: row; /* se convierte en fila para que quepan dos o más por línea si hay espacio */
+    flex-basis: auto; /*define el valor inicial del tamaño, en auto va a hacer que sea el mismo valor que el widht o height*/
+    align-items: center;
+    width: 100%;
+}
+
+.equipaje1img,
+.equipaje2img,
+.equipaje3img,
+.equipaje4img {
+    
+    height: auto;
+    width: 30%;
+}
+
+.info1img,
+.info2img,
+.info3img,
+.info4img {
+    width: 50%;
+    height: auto;
+    margin-bottom: 50px;
+    /*defino ancho de las imagenes y el espacio que tendra en relacion a la de abajo*/
+}
+
+
+
+
+.equipaje1,
+.equipaje2,
+.equipaje3,
+.equipaje4 {
+    /* margin-bottom: 50px; no es necesario, se sigue viendo bien sin */
+    display:flex ;
+    flex-direction: row; /* texto e imagen uno al lado del otro porque es fila */
+    justify-content: space-between;/* deja espacio entre texto e imagen */
+    align-items: center;     
+}
+
+.informacion-reservas {
+    padding: 30px;
+}
+
+.info-formulario {
+    width: 100%;
+    padding: 20px ;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column; /*asi se posiciona una debajo de la otra sin importar el tamaño*/
+
+}
+
+label,
+input,
+select, 
+textarea{ 
+    width: 50%;
+    color: #1D71B8;
+    padding: 8px;
+    border-radius: 10px;
+    margin: 5px auto;
+}
+
+input{
+    margin-bottom: 20px;
+}
+
+.enviar {
+    width: 130px; /*enviartiene un ancho distinto*/
+}
+
+.enviar:hover {
+    color: white;
+    background-color: #1D71B8;
+    width: 135px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 10px rgba(0,0,0,.5);
+    font-weight: bold;
+}
+
+textarea {
+    min-height: 120px;
+    max-height: 300px;
+    min-width: 25%;
+    max-width: 25%;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+input:focus {
+   background-color: #7cb3d7;
+   border: #000082;
+}
+
+.redes-sociales {
+    background-color: #1D71B8;
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.redesh4 {
+    padding:30px;
+    color: white;
+    font-size: 20px;
+   
+}
+
+.diviconos {
+    display: flex;
+    /* Centra los íconos horizontalmente */
+    justify-content: space-between; 
+    /* Espacio entre los íconos (como solicitaste) */
+    margin: 0 20px; 
+    padding-bottom: 30px; /* Espacio debajo de los íconos antes de terminar el footer */
+}
+
+.redes-sociales a {
+    color: white;
+    text-align: center;
+    width: 60px;
+    height: 40px;
+    padding: 10px ;
+    font-size: 30px;
+    margin: 0 20px;
+    border-radius: 10px;
+}
+
+.diviconos {
+    display: flex;
+}
+
+footer .redes-sociales .instagram:hover { 
+    background: #6f3f9b; 
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 10px rgba(0,0,0,.5);
+}
+
+footer .redes-sociales .facebook:hover { 
+    background: #3b5998;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 10px rgba(0,0,0,.5);
+}
+
+
+footer .redes-sociales .youtube:hover {
+    background: #cd201f;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 10px rgba(0,0,0,.5);
+}
+
+@media screen and (max-width: 800px) {
+    
+    /* el header pasa a ser columna*/
+    header .contenedor {
+        flex-direction: column;
+        align-items: center; /*centra el logo y el menu horizontalmente */
+        padding: 15px 10px; /*ayuda gemini para que quede mejor y no se rompa */
+    }
+
+    header .logoturixtrip {
+        margin-bottom: 15px; /* Espacio entre logo y menu */
+    }
+
+    header .menu {
+        width: 100%; /* ocupa todo el anvho disponible */
+        text-align: center; /*centra el texto*/
+        padding: 40px 0; /*separa un poco el menu del borde*/
+    }
+
+    header .menu a {
+        
+        margin: 20px 20px; /*intento separar los "a" pero no funciona*/
+    }
+
+    .seccion-inicio { /*asi hacemos que la primer sección me ocupe el 100% pero cada parte por separado*/
+        width: 100%;
+        flex-direction: column; /* para que paquetes y ofertas queden uno debajo del otro*/
+        margin: 0; /* Elimina márgenes laterales grandes en móvil (importante, dado por gemini)*/
+    }
+
+    .seccion-segunda { /*asi hacemos que la segunda sección me ocupe el 100%*/
+        width: 100%;
+    }
+
+   
+    .paquetes,
+    .ofertas {  /*asi las secciones principales ocupan todo el ancho*/
+        /*flex: 0 0 100%; *//* Ahora ocupan el 100% del ancho ayuda gemini*/
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 30px; /*espacio entrepaquetes y ofertas */
+    }
+
+    /* ESTILOS CLAVE PARA EL EQUIPAJE ayuda gemini */
+    
+    .divequipaje {
+        /* en celus queremos que se apilen centrados, no space-between */
+        justify-content: center;
+        padding: 20px 10px; /* Reduce el padding lateral en móviles */
+    }
+
+    .paquete-equipaje {
+        /* CLAVE: Fuerza a que cada paquete ocupe el 100% del ancho,
+           obligando a que el siguiente baje de línea. */
+        width: 100%;
+        min-width: auto; /* Anula el min-width global  ayuda ia*/
+        justify-content: center;
+        margin-bottom: 20px; /* Añade espacio entre los paquetes apilados */
+    }
+
+
+    .info1img,
+    .info2img,
+    .info3img,
+    .info4img {
+        width: 60%; /* Ajusta el ancho para que quepa bien en el 100% del contenedor */
+    }
+
+    .equipaje1img,
+    .equipaje2img,
+    .equipaje3img,
+    .equipaje4img {
+        width: 30%; /* La ilustración debe ser más pequeña */
+    }
+
+}

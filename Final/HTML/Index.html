@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Permite que el sitio sea responsivo y establece que el tamaño inicial sea de 1-->
+    <title>Turixtrip</title>
+    <meta name="keywords"
+        content="viajes, vuelos, vuelos baratos, paquetes, viajes latam, brasil, argentina, chile, uruguay, paraguay, excursiones, avion, vacaciones, trip, turixtrip, turismo, explorar, viajar aventuras, explorar">
+    <!--Palabras claves: dentro de content van las palabras claves relacionadas a nuestro sitio web-->
+    <meta name="description"
+        content="Este es un sitio web donde podrás comprar paquetes a distintos paises al mejor precio y con seguridad garantizada">
+    <!--Es la que google usa actualmente para el posicionamiento, 150 caracteres recomendados, aca debemos describir nuestro sitio-->
+    <meta name="author" content="Barrio Anna Valentina">
+    <!--Establecemos autor-->
+    <link rel="stylesheet" href="../CSS/normalize.css">
+    <!--SE linkea normalize, que deja el margin y padding inicial en cero-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!--Linkeamos para tener los iconos disponibles-->
+    <link rel="stylesheet" href="../CSS/Turixtrip.css">
+</head>
+
+<body>
+    <header>
+        <div class="contenedor">
+            <img src="../imagenes/Recurso 1.png" alt="logo turixtrip" class="logoturixtrip">
+            <nav class="menu">
+                <!--PREGUNTAR: como hacer paar clickearlo y que te lleve a esa parte de la página-->
+                <a href="#sobrenosotros">Sobre nosotros</a>
+                <a href="#tipsdeviaje">Tips de viaje</a> <!--asi hacemos que al agregar un id con el mismo nombre en el section correspondiente te redirija a esa parte-->
+                <a href="#equipajeid">Equipaje</a>
+                <a href="#reservasid">Reservas</a>
+                <a href="#contactoid">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="seccion-inicio">
+        <section class="paquetes">
+            <!--Creamos la sección "paquetes" para incluir todos los articulos relacionados-->
+            <h2>Paquetes destacados</h2>
+            <article class="paquetes">
+                <!--Un articulo por sección, compuesto por cajas (divs) cada caja será clickeable para aportar información-->
+                <div class="buzios">
+                    <a href="buzios.html" class="paquete-contenido" target="_blank"><img src="../imagenes/Buzios.jpg" alt="Buzios" class="paquetesimg"><h4>Buzios</h4></a>
+                    
+                    <!--quiero poner un > de icono dentro e imagen de fondo(descartado)-->
+                </div>
+
+                <div class="salta">
+                    <a href="salta.html" class="paquete-contenido" target="_blank"><img src="..//imagenes/salta.jpg" alt="Salta" class="paquetesimg"><h4>Salta</h4></a>
+                </div>
+
+                <div class="bariloche">
+                    <a href="bariloche.html" class="paquete-contenido" target="_blank"><img src="..//imagenes/Bariloche.jpg" alt="Bariloche" class="paquetesimg"><h4>Bariloche</h4></a>
+                </div>
+
+                <div class="florianopolis">
+                    <a href="florianopolis.html" class="paquete-contenido" target="_blank"><img src="../imagenes/Florianopolis.png" alt="Florianopolis"
+                            class="paquetesimg"><h4>Florianopolis</h4></a>
+                </div>
+
+                <div class="mendoza">
+                    <a href="mendoza.html" class="paquete-contenido" target="_blank"><img src="../imagenes/Mendoza.jpg" alt="Mendoza" class="paquetesimg"><h4>Mendoza</h4></a>
+                </div>
+
+                <div class="misiones">
+                    <a href="misiones.html" class="paquete-contenido" target="_blank"><img src="../imagenes/Misiones.jpg" alt="Misiones" class="paquetesimg"><h4>Misiones</h4></a>
+                </div>
+            </article>
+        </section>
+
+        <aside class="ofertas">
+            <!--Se agrega una barra lateral, con elementos como img y textos-->
+            <div class="general-ofertas">
+                <h3>Ofertas de último minuto</h3>
+                <div class="dentro-ofertas">
+                    <ul>
+                        <li class="ofertasli">Florianopolis desde <strong>USD $300</strong> <img
+                                src="../imagenes/florianopolis oferta.jpg" alt="Florianopolis"
+                                class="florianopolisofertaimg"></li>
+                        <li class="ofertasli"><strong>Escapada a Mendoza</strong> con <strong>2x1</strong> <img
+                                src="../imagenes/mendoza oferta.jpg" alt="Mendoza" class="mendozaofertaimg"></li>
+                        <li class="ofertasli">Paquetes a <strong>Iguazú</strong> en temporada de <strong>Black
+                                friday</strong> <img src="../imagenes/iguazu oferta.jpg" alt="Iguazu"
+                                class="iguazuofertaimg"></li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+    </div>    
+
+    <div class="seccion-segunda">
+        <section class="feriados">
+            <!--Creamos la sección "feriados" para adjuntar un calendario con los feriados-->
+            <h2 class="feriadosh2">Feriados 2025</h2>
+            <article>
+                <div class="linkferiados">
+                    <p><strong><a href="https://www.argentina.gob.ar/interior/feriados-nacionales-2025"
+                                target="_blank" class="aferiado">Clickea acá</a></strong> para ver el próximo feriado ideal para tu
+                        viaje.</p>
+                    <!--Link para ver la página oficial del gobierno con los feriados. El blank hace que esta se abra en una nueva pestaña-->
+                </div>
+                <div class="calendario">
+                    <img src="../imagenes/calendario2.png" alt="Calendario 2025">
+                    <!--La imagen es para crear un primer vistazo de los proximos feriados-->
+                </div>
+            </article>
+        </section>
+
+        <section class="destinos">
+            <!--Creamos la sección "destinos" para incluir todos los articulos relacionados-->
+            <h2>Nuestros destinos</h2>
+            <p>¿Dónde podes viajar con Turixtrip?</p>
+            <article class="destinos">
+                <!--No clikeable. Sólo decorativo e informativo.-->
+                <div class="argentina">
+                    <img src="../imagenes/Argentina.jpg" alt="Argentina" class="destinos-contenido">
+                    <h4 class="destinos-h4">Argentina</h4>
+                </div>
+
+                <div class="brasil">
+                    <img src="../imagenes/Brasil.jpg" alt="Brasil" class="destinos-contenido">
+                    <h4 class="destinos-h4">Brasil</h4>
+                </div>
+
+                <div class="uruguay">
+                    <img src="../imagenes/Uruguay.png" alt="Uruguay" class="destinos-contenido">
+                    <h4 class="destinos-h4">Uruguay</h4>
+                </div>
+
+                <div class="chile">
+                    <img src="../imagenes/Chile.jpg" alt="Chile" class="destinos-contenido">
+                    <h4 class="destinos-h4">Chile</h4>
+                </div>
+
+                <div class="paraguay">
+                    <img src="../imagenes/Uruguay.png" alt="Paraguay" class="destinos-contenido">
+                    <h4 class="destinos-h4">Paraguay</h4>
+                </div>
+            </article>
+        </section>
+
+        <section class="sobrenosotros" id="sobrenosotros">
+            <h2 class="h2sb">Sobre nosotros</h2>
+            <article>
+                <div>
+                    <p>En TurixTrip creemos que viajar no es solo moverse de un lugar a otro, sino vivir
+                        experiencias que quedan para siempre.
+                    </p>
+
+                    <p>
+                        Somos un equipo apasionado por descubrir el mundo y compartirlo con vos. Nuestra
+                        misión es diseñar viajes auténticos, accesibles y llenos de momentos únicos, ya sea
+                        que quieras relajarte en la playa, explorar una ciudad vibrante o lanzarte a una nueva aventura.
+                    </p>
+
+                    <p>
+                        Trabajamos cada destino con dedicación, combinando paquetes flexibles, ofertas exclusivas y un
+                        trato
+                        personalizado, para que solo tengas que preocuparte por disfrutar.
+                    </p>
+
+                    <p>
+                        Porque cada viaje empieza con un sueño, y en TurixTrip te ayudamos a hacerlo realidad.
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <section class="tipsdeviaje" id="tipsdeviaje">
+            <h2>Tips de viaje</h2>
+            <article>
+                <div>
+                    <ol>
+                        <li>
+                            <h4>Viajá liviano</h4>
+                            <p>Llevá solo lo necesario. Una mochila bien organizada vale más que una valija gigante.</p>
+                        </li>
+
+                        <li>
+                            <h4>Usá apps útiles</h4>
+                            <p>Google Maps sin conexión, traductores y conversores de moneda pueden salvarte el viaje.
+                            </p>
+                        </li>
+
+                        <li>
+                            <h4>Cuidá tus documentos</h4>
+                            <p>Llevá fotocopias o copias digitales de tu pasaporte y pasajes.</p>
+                        </li>
+
+                        <li>
+                            <h4>Aprovechá los feriados</h4>
+                            <p>Planificar con anticipación te permite viajar más barato y con menos estrés.</p>
+                        </li>
+
+                        <li>
+                            <h4>Probá la comida local</h4>
+                            <p>No te quedes con lo clásico, cada destino tiene sabores únicos que vale la pena
+                                descubrir.</p>
+                        </li>
+                    </ol>
+                </div>
+            </article>
+        </section>
+
+        <section class="equipaje" id="equipajeid">
+            <h2>Equipaje</h2>
+            <article>
+                <div class="divequipaje">
+                    <div class="paquete-equipaje">
+                        <img src="../imagenes/1.png" alt="Info1" class="info1img">
+                        <img src="../imagenes/equipajes_Mesa de trabajo 1.png" alt="Articulo Personal" class="equipaje1img">
+                    </div>
+
+                    <div class="paquete-equipaje">
+                        <img src="../imagenes/2.png" alt="Info2" class="info2img">
+                        <img src="../imagenes/equipajes-02.png" alt="Equipaje de Mano" class="equipaje2img">
+                    </div>
+
+                    <div class="paquete-equipaje">
+                        <img src="../imagenes/3.png" alt="Info3" class="info3img">
+                        <img src="../imagenes/equipajes-03.png" alt="Equipaje Facturado" class="equipaje3img">
+                    </div>
+
+                    <div class="paquete-equipaje">
+                        <img src="../imagenes/4.png" alt="Info4" class="info4img">
+                        <img src="../imagenes/equipajes-04.png" alt="Equipaje Sobre-dimensionado" class="equipaje4img">
+                    </div>
+                
+                </div>
+            </article>
+        </section>
+
+        <!-- <section class="reservas">
+            <h2>¿Querés reservas u obtener más información?</h2>
+            <p>Rellená el siguiente formulario</p>
+            <article>
+                <form action="" class="formulario">
+                    <label for="nombre">Nombre y apellido:</label>
+                    <input type="text" id="Nombre" placeholder="Nombre y apellido" name="Nombre" required>
+                
+                    <label for="correo">Correo:</label>
+                    <input type="Email" Id="Correo" placeholder="Correo" name="Correo" required>
+
+                    <label for="destino">¿Qué destino queres visitar?</label>
+                        <select name="destino" id="destino">
+                            <option value="001">Argentina</option>
+                            <option value="002">Brasil</option>
+                            <option value="003">Chile</option>
+                            <option value="004">Uruguay</option>
+                            <option value="005">Paraguay</option>
+                        </select>      
+                        
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea name="mensaje" id="mensaje" placeholder="Mensaje" maxlength="500"></textarea>
+                </form>
+            </article>
+        </section> -->
+
+
+
+
+        <footer>
+            <!--Se crea el pie de pagina con un formulario para que se pueda solicitar información y adjuntar las redes sociales-->
+            <div class="informacion-reservas" id="reservasid">
+                <h3>Para reservas o más información</h3>
+                <form action="recibe.js" class="info-formulario">
+                    <label for="nombre" class="nombre">Nombre:</label>
+                    <input type="text" id="Nombre" placeholder="Nombre" maxlength="10" size="50" name="Nombre" required>
+
+                    <label for="Apellido" class="apellido">Apellido:</label>
+                    <input type="text" id="Apellido" placeholder="Apellido" maxlength="10" size="50" name="Apellido"
+                        required>
+
+                    <label for="email" class="email">Email:</label>
+                    <input type="Email" Id="Correo" placeholder="Email" name="Email" required>
+
+                    <label for="destino" class="destinodesplegable">¿Qué destino querés consultar?</label>
+                    <select name="destino" id="destino" required>
+                        <option value="001">Argentina</option>
+                        <option value="002">Brasil</option>
+                        <option value="003">Chile</option>
+                        <option value="004">Uruguay</option>
+                        <option value="005">Paraguay</option>
+                    </select>
+
+                    <!-- <label for="mensaje" class="mensaje"></label>  me gusta mas como queda sin el "mensaje:"-->
+                    <textarea name="mensaje" id="mensaje" placeholder="Mensaje"></textarea>
+
+                    <input type="Submit" value="Enviar" class="enviar">
+                </form>
+            </div>
+
+            <div class="redes-sociales" id="contactoid">
+
+                <h4 class="redesh4">Nuestras redes</h4>
+                
+                <!-- <section class="redes-sociales"> -->
+                    <div class="diviconos">
+                        <!-- <div> -->
+                            <a class="instagram" href="http://www.instagram.com/" target="_blank"><em
+                            class="fab fa-instagram"></em></a>
+                        <!-- </div> -->
+
+                        <!-- <div> -->
+                            <a class="facebook" href="http://www.facebook.com/" target="_blank"><em
+                            class="fab fa-facebook"></em></a>
+                        <!-- </div> -->
+
+                        <!-- <div> -->
+                            <a class="youtube" href="http://www.youtube.com/" target="_blank"><em
+                            class="fab fa-youtube"></em></a>
+                        <!-- </div> -->
+                    </div>
+                <!-- </section> -->
+            </div>
+        </footer>
+    </div>
+    <script src="../js/turixtrip.js"></script> <!--Se enlaza con el código de js, el cual tira una alerta-->
+</body>
+
+</html>
